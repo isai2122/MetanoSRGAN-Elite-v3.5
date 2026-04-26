@@ -1,0 +1,230 @@
+{
+  "version": "3.5",
+  "timestamp": "2026-04-26T03:12:17.925498+00:00",
+  "fecha_dato": "2026-04-25",
+  "total_puntos_escaneados": 10,
+  "total_certificadas": 5,
+  "total_alertas_elite": 0,
+  "elite_score_maximo": 52.0,
+  "perdida_total_usd_dia": 0.19,
+  "impacto_co2e_anual_ton": 9.6,
+  "tickets_generados": 0,
+  "detecciones": [
+    {
+      "id_evento": "galán_2026-04-25_031217",
+      "fecha_deteccion": "2026-04-26T03:12:17.462251+00:00",
+      "fecha_dato": "2026-04-25",
+      "fuente": "Sentinel-5P/Copernicus-CAMS",
+      "activo_cercano": "Galán",
+      "tipo_activo": "Compresión",
+      "operador": "TGI",
+      "lat": 6.89,
+      "lon": -73.72,
+      "ch4_ppb_total": 2149.2,
+      "ch4_ppb_anomaly": 229.2,
+      "intensidad_ppb": 2149.2,
+      "wind_speed": 0.56,
+      "wind_deg": 170,
+      "distancia_km": 0.0,
+      "persistencia_dias": 1,
+      "score_prioridad": 0,
+      "categoria_alerta": "VIGILANCIA",
+      "url_evidencia": "https://s5phub.copernicus.eu/dhus/#/home",
+      "methane_index": 0.25,
+      "ndmi_val": -0.2,
+      "certificacion_espectral": "CERTIFICADO",
+      "probabilidad_gas_real": 0.99,
+      "flujo_kgh": 0.0147,
+      "perdida_economica_usd_dia": 0.07,
+      "impacto_co2e_anual_ton": 3.61,
+      "proyeccion_pluma": {
+        "origen": [
+          6.89,
+          -73.72
+        ],
+        "proyeccion_1h": [
+          6.907886,
+          -73.723177
+        ],
+        "distancia_alcance_km": 2.02,
+        "direccion_viento_deg": 170,
+        "velocidad_viento_ms": 0.56
+      },
+      "elite_score": 52.0,
+      "color_alerta": "verde_oscuro"
+    },
+    {
+      "id_evento": "norean_2026-04-25_031216",
+      "fecha_deteccion": "2026-04-26T03:12:16.486489+00:00",
+      "fecha_dato": "2026-04-25",
+      "fuente": "Sentinel-5P/Copernicus-CAMS",
+      "activo_cercano": "Norean",
+      "tipo_activo": "Producción",
+      "operador": "Ecopetrol",
+      "lat": 7.2,
+      "lon": -73.65,
+      "ch4_ppb_total": 2027.4,
+      "ch4_ppb_anomaly": 107.4,
+      "intensidad_ppb": 2027.4,
+      "wind_speed": 0.11,
+      "wind_deg": 297,
+      "distancia_km": 0.0,
+      "persistencia_dias": 1,
+      "score_prioridad": 0,
+      "categoria_alerta": "MONITOREO RUTINARIO",
+      "url_evidencia": "https://s5phub.copernicus.eu/dhus/#/home",
+      "methane_index": 0.25,
+      "ndmi_val": -0.2,
+      "certificacion_espectral": "CERTIFICADO",
+      "probabilidad_gas_real": 0.99,
+      "flujo_kgh": 0.0061,
+      "perdida_economica_usd_dia": 0.03,
+      "impacto_co2e_anual_ton": 1.5,
+      "proyeccion_pluma": {
+        "origen": [
+          7.2,
+          -73.65
+        ],
+        "proyeccion_1h": [
+          7.19838,
+          -73.646796
+        ],
+        "distancia_alcance_km": 0.4,
+        "direccion_viento_deg": 297,
+        "velocidad_viento_ms": 0.11
+      },
+      "elite_score": 39.4,
+      "color_alerta": "verde"
+    },
+    {
+      "id_evento": "barrancabermeja_2026-04-25_031214",
+      "fecha_deteccion": "2026-04-26T03:12:14.090757+00:00",
+      "fecha_dato": "2026-04-25",
+      "fuente": "Sentinel-5P/Copernicus-CAMS",
+      "activo_cercano": "Barrancabermeja",
+      "tipo_activo": "Refinería",
+      "operador": "Ecopetrol",
+      "lat": 7.065,
+      "lon": -73.85,
+      "ch4_ppb_total": 2010.9,
+      "ch4_ppb_anomaly": 90.9,
+      "intensidad_ppb": 2010.9,
+      "wind_speed": 0.97,
+      "wind_deg": 235,
+      "distancia_km": 0.0,
+      "persistencia_dias": 1,
+      "score_prioridad": 0,
+      "categoria_alerta": "MONITOREO RUTINARIO",
+      "url_evidencia": "https://s5phub.copernicus.eu/dhus/#/home",
+      "methane_index": 0.25,
+      "ndmi_val": -0.2,
+      "certificacion_espectral": "CERTIFICADO",
+      "probabilidad_gas_real": 0.99,
+      "flujo_kgh": 0.0101,
+      "perdida_economica_usd_dia": 0.05,
+      "impacto_co2e_anual_ton": 2.48,
+      "proyeccion_pluma": {
+        "origen": [
+          7.065,
+          -73.85
+        ],
+        "proyeccion_1h": [
+          7.083044,
+          -73.824033
+        ],
+        "distancia_alcance_km": 3.49,
+        "direccion_viento_deg": 235,
+        "velocidad_viento_ms": 0.97
+      },
+      "elite_score": 38.6,
+      "color_alerta": "verde"
+    },
+    {
+      "id_evento": "payoa_2026-04-25_031217",
+      "fecha_deteccion": "2026-04-26T03:12:17.924541+00:00",
+      "fecha_dato": "2026-04-25",
+      "fuente": "Sentinel-5P/Copernicus-CAMS",
+      "activo_cercano": "Payoa",
+      "tipo_activo": "Producción",
+      "operador": "Ecopetrol",
+      "lat": 7.05,
+      "lon": -73.48,
+      "ch4_ppb_total": 1994.6,
+      "ch4_ppb_anomaly": 74.6,
+      "intensidad_ppb": 1994.6,
+      "wind_speed": 0.69,
+      "wind_deg": 150,
+      "distancia_km": 0.0,
+      "persistencia_dias": 1,
+      "score_prioridad": 0,
+      "categoria_alerta": "MONITOREO RUTINARIO",
+      "url_evidencia": "https://s5phub.copernicus.eu/dhus/#/home",
+      "methane_index": 0.1282,
+      "ndmi_val": -0.0625,
+      "certificacion_espectral": "CERTIFICADO",
+      "probabilidad_gas_real": 0.988,
+      "flujo_kgh": 0.0059,
+      "perdida_economica_usd_dia": 0.03,
+      "impacto_co2e_anual_ton": 1.45,
+      "proyeccion_pluma": {
+        "origen": [
+          7.05,
+          -73.48
+        ],
+        "proyeccion_1h": [
+          7.06938,
+          -73.491274
+        ],
+        "distancia_alcance_km": 2.48,
+        "direccion_viento_deg": 150,
+        "velocidad_viento_ms": 0.69
+      },
+      "elite_score": 36.6,
+      "color_alerta": "verde"
+    },
+    {
+      "id_evento": "casabe_2026-04-25_031216",
+      "fecha_deteccion": "2026-04-26T03:12:16.010442+00:00",
+      "fecha_dato": "2026-04-25",
+      "fuente": "Sentinel-5P/Copernicus-CAMS",
+      "activo_cercano": "Casabe",
+      "tipo_activo": "Producción",
+      "operador": "Ecopetrol",
+      "lat": 6.75,
+      "lon": -73.98,
+      "ch4_ppb_total": 1960.4,
+      "ch4_ppb_anomaly": 40.4,
+      "intensidad_ppb": 1960.4,
+      "wind_speed": 0.11,
+      "wind_deg": 117,
+      "distancia_km": 0.0,
+      "persistencia_dias": 1,
+      "score_prioridad": 0,
+      "categoria_alerta": "MONITOREO RUTINARIO",
+      "url_evidencia": "https://s5phub.copernicus.eu/dhus/#/home",
+      "methane_index": 0.1282,
+      "ndmi_val": -0.0625,
+      "certificacion_espectral": "CERTIFICADO",
+      "probabilidad_gas_real": 0.988,
+      "flujo_kgh": 0.0023,
+      "perdida_economica_usd_dia": 0.01,
+      "impacto_co2e_anual_ton": 0.56,
+      "proyeccion_pluma": {
+        "origen": [
+          6.75,
+          -73.98
+        ],
+        "proyeccion_1h": [
+          6.75162,
+          -73.983201
+        ],
+        "distancia_alcance_km": 0.4,
+        "direccion_viento_deg": 117,
+        "velocidad_viento_ms": 0.11
+      },
+      "elite_score": 32.7,
+      "color_alerta": "verde"
+    }
+  ],
+  "status": "OPERATIONAL_24_7"
+}

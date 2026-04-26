@@ -1,0 +1,14 @@
+{
+  "system_status": "OPERATIONAL_24_7",
+  "version": "3.5",
+  "last_execution": "2026-04-26T03:12:17.925854+00:00",
+  "next_check": "2026-04-26T06:12:17.925860+00:00",
+  "data_source": "Copernicus Sentinel-5P REAL + Open-Meteo",
+  "last_results": {
+    "total_alertas": 5,
+    "alertas_criticas_elite_score_80": 0,
+    "perdida_total_usd_dia": 0.19,
+    "impacto_co2e_anual_ton": 9.6,
+    "elite_score_maximo": 52.0
+  }
+}
